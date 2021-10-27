@@ -1,1 +1,1 @@
-[Captain Kuro](https://www.google.com/url?sa=i&url=http%3A%2F%2Fonepiece14blog.blogspot.com%2Fp%2Fcapita-pallasso-buggy.html&psig=AOvVaw2XJFhWxq-NbhT-DwLHAR7-&ust=1635431895479000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLiEsNzo6vMCFQAAAAAdAAAAABAh)
+[Captain Kuro]()
