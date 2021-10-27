@@ -5,4 +5,4 @@
 # **BUGGY**
 [![Buggy]()](Captain%20Buggy%20The%20Clown)
 # **ARLONG**
-[![Arlong]()](Captain%20Arlong)
+[![Arlong](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Arlong%20Wanted.jpg)](Captain%20Arlong)
