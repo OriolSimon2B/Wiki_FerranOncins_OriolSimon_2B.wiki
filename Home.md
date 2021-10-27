@@ -1,4 +1,4 @@
-[Capità Kuro](Capit%E0%20Kuro)
+[Capità Kuro](Captain%20Kuro)
 Don Krieg
 Buggy
 Arlong
