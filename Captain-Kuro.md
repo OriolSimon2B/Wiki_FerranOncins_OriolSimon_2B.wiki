@@ -19,4 +19,4 @@
 #
 + Actor de doblaje: Kōichi Hashimoto - Japón / Juan Carlos Lozano - España / Armando Coria - Mexico
 #
-[![Kuro](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Kuro_Anime_Infobox.png?raw=true)](Captain%20Kuro)
+[![(https://onepiece.fandom.com/es/wiki/Kuro)](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Kuro_Anime_Infobox.png?raw=true)](Captain%20Kuro)
