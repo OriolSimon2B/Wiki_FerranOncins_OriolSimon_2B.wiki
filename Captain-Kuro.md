@@ -1,5 +1,5 @@
 **Ficha Técnica**
-+ Nombre: Kuro
++ Nombre: Kuro de los Cien Planes
 #
 + Raza: Humano
 #
