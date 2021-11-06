@@ -1,22 +1,24 @@
 **Ficha Técnica**
-+ Nombre: Kuro
++ Nombre: Arlong la Sierra
 #
-+ Raza: Humano
++ Raza: Gyojin
 #
-+ Ocupación: Capitán ; Mayordomo de la familia de Kaya
++ Ocupación: Capitán
 #
-+ Aliados: Piratas Gato Negro
++ Aliados: Piratas Arlong
 #
-+ Recompensa: 16.000.000 Belly
++ Recompensa: 20.000.000 Belly 
 #
-+ Edad: 35 años (Vol. 84 se revela su edad)
++ Edad: 41 años (capitulo 621 se revela su edad)
 #
-+ Fecha de nacimiento: 22 de Abril
++ Fecha de nacimiento: 3 de Mayo
 #
-+ Altura: 207 cm
++ Altura: 263 cm
 #
-+ Primera aparición: Capitulo 23. Episodio 9
++ Residencia: Isla Gyojin ; Renombrada a Arlong Park
 #
-+ Actor de doblaje: Kōichi Hashimoto - Japón / Juan Carlos Lozano - España / Armando Coria - Mexico
++ Primera aparición: Capítulo 69; Episodio 31
 #
-[![Kuro](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Kuro_Anime_Infobox.png?raw=true)](Captain%20Kuro)
++ Actor de doblaje: Jūrōta Kosugi - Japón / Francisco Andrés Valdivia - España / Ricardo Méndez - Mexico
+#
+[![Arlong](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Arlong_Anime_Infobox.png?raw=true)
