@@ -1,1 +1,12 @@
-Buggy
+**Ficha técnica**
+
+* Nombre: Buggy el Payaso Estrella
+* Raza: Humano
+* Ocupación: Pirata, capitán, grumete (antes)
+* Afiliaciones: Piratas de Buggy, Los siete guerreros del mar, Piratas de Roger 
+* Recompensa: 15.000.000 Belly
+* Edad: 39 años 
+* Fecha de nacimiento: 8 de Agosto
+* Altura: 192 cm
+* Primera aparición: Capítulo 8, episodio 4
+* Actores de doblaje: Shigeru Chiba - Japón / Alfredo Martínez- España / Manuel Campuzano - México
