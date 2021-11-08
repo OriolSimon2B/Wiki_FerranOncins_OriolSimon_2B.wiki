@@ -20,4 +20,4 @@
 #
 * Actores de doblaje: Fumihiko Tachiki - Japón / Antonio Llano - España / Víctor Covarrubias - México
 #
-[![Krieg](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Don_Krieg.png)](Don%20Krieg)
+[![Krieg]()](Don%20Krieg)
