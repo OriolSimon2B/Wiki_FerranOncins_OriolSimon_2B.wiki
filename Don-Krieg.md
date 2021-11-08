@@ -20,3 +20,4 @@
 #
 * Actores de doblaje: Fumihiko Tachiki - Japón / Antonio Llano - España / Víctor Covarrubias - México
 #
+[![Krieg](https://github.com/OriolSimon2B/Wiki_FerranOncins_OriolSimon_2B/blob/main/Wiki%20Resourses/Kuro_Anime_Infobox.png?raw=true)](Don%20Krieg)
